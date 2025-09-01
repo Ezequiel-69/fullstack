@@ -96,4 +96,8 @@ titulos.addEventListener('mouseleave', function(){
     titulos.textContent = "Saliste del titulo "
 })
 
+document.getElementById('user-section').innerHTML = `
+  <img src="URL_DE_FOTO_DE_PERFIL" alt="perfil" class="rounded-circle" width="32" height="32">
+  <span class="text-white ms-2">NombreUsuario</span>
+`;
 
