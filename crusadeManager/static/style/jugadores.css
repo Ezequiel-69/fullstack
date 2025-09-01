@@ -1,0 +1,70 @@
+:root {
+    --primary-color: #bd3b0f;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.5)),
+        /*Para que la imagen se oscurezca*/
+        url('../img/fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    /*La imagen se ajusta un poco*/
+    color: rgb(250, 250, 250);
+    /*Color de las letras directamente en el body*/
+
+}
+
+.faction-badge {
+    padding-left: 0.625rem;  /* px-2.5 */
+    padding-right: 0.625rem;
+    padding-top: 0.125rem;   /* py-0.5 */
+    padding-bottom: 0.125rem;
+    border-radius: 9999px;   /* rounded-full */
+    font-size: 0.75rem;      /* text-xs */
+    font-weight: 600;        /* font-semibold */
+}
+
+.faction-space-marines {
+    background-color: #1e3a8a; /* bg-blue-900 */
+    color: #bfdbfe;            /* text-blue-200 */
+}
+
+@container(max-width:480px) {
+    .table-480 {
+        display: none;
+    }
+}
+
+@container(max-width:360px) {
+    .table-360 {
+        display: none;
+    }
+}
+
+@container(max-width:240px) {
+    .table-240 {
+        display: none;
+    }
+}
+
+@container(max-width:120px) {
+    .table-120 {
+        display: none;
+    }
+}
+
+/* Personaliza el scroll vertical y horizontal */
+::-webkit-scrollbar {
+    width: 24px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: #222;
+}
