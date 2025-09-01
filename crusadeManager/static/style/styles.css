@@ -1,0 +1,75 @@
+:root {
+  --primary-color: #bd3b0f;
+  --secondary-color: #4a1d1f;
+  --background-color: #1a1a1a;
+  --text-primary: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --border-color: #c58c2ddb;
+}
+
+body[data-page="login"] {
+  margin: 0;
+  height: 100vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), /*Para que la imagen se oscurezca*/
+    url('../img/fondo.jpg') no-repeat center center fixed;
+  background-size: cover; /*La imagen se ajusta un poco*/
+  color: rgb(250, 250, 250); /*Color de las letras directamente en el body*/
+  
+}
+
+body[data-page="register"] {
+  margin: 0;
+  height: 100vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), /*Para que la imagen se oscurezca*/
+    url('../img/fondo2.jpg') no-repeat center center fixed;
+  background-size: cover; /*La imagen se ajusta un poco*/
+  color: rgb(250, 250, 250); /*Color de las letras directamente en el body*/
+  
+}
+
+.warhammer-border {
+  border: 2px solid var(--border-color);
+  box-shadow: 0 0 15px var(--border-color), inset 0 0 15px var(--border-color);
+  position: relative;
+  background: repeating-linear-gradient(45deg, var(--background-color), var(--background-color) 10px, rgba(0,0,0,0.5));
+}
+
+.warhammer-border::before,
+.warhammer-border::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23c58c2d'%3E%3Cpath fill-rule='evenodd' d='M10 0L12.928 6.036L20 7.236L15 12.09L16.18 19.021L10 15.777L3.82 19.021L5 12.09L0 7.236L7.072 6.036L10 0Z' clip-rule='evenodd' /%3E%3C/svg%3E");
+  background-size: contain;
+}
+.warhammer-border::before {
+  top: -10px;
+  left: -10px;
+}
+.warhammer-border::after {
+  bottom: -10px;
+  right: -10px;
+  transform: rotate(180deg);
+}
+.input-field {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-family: "Roboto", sans-serif;
+}
+.input-field::placeholder {
+  color: var(--text-secondary);
+}
+.v1-button {
+  background-color: var(--primary-color);
+  border: 1px solid #ff5a1f;
+  box-shadow: 0 0 10px var(--primary-color);
+  transition: all 0.3s ease;
+}
+.v1-button:hover {
+  background-color: #ff5a1f;
+  box-shadow: 0 0 20px #ff5a1f;
+}

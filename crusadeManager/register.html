@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Stitch Design</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="static/style/styles.css"/>
+
+</head>
+
+<body data-page="register">
+    
+        <div class="layout-container flex h-full grow flex-col items-center justify-center py-12">
+            
+            <div class="warhammer-border p-8 rounded-lg w-full max-w-md">
+
+                <div class="flex flex-col items-center mb-6">
+
+                    <svg class="h-16 w-16 text-[var(--border-color)] mb-4" fill="none" viewBox="0 0 48 48"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M24 4C13.52 4 4.8 12.28 4.8 22.4C4.8 28.48 8.16 34.96 14.4 38.48L15.36 44H32.64L33.6 38.48C39.84 34.96 43.2 28.48 43.2 22.4C43.2 12.28 34.48 4 24 4ZM19.2 13.6H28.8V23.2L24 28L19.2 23.2V13.6Z"
+                            fill="currentColor"></path>
+                        <path
+                            d="M12 36L10.08 30.16C7.44 27.28 5.76 24 5.76 22.4C5.76 12.8 13.92 4.96 24 4.96C34.08 4.96 42.24 12.8 42.24 22.4C42.24 24 40.56 27.28 37.92 30.16L36 36H12Z"
+                            stroke="currentColor" stroke-width="1.5"></path>
+                    </svg>
+
+                    <h1 class="text-4xl text-center text-white font-bold leading-tight tracking-wider uppercase"
+                        style="text-shadow: 0 0 10px var(--border-color);">
+                        Pledge Fealty
+                    </h1>
+                </div>
+
+                <div class="space-y-6">
+
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">person</span>
+                        <input
+                            class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
+                            placeholder="Username" type="text" />
+                    </div>
+
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">email</span>
+                        <input
+                            class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
+                            placeholder="Email" type="email" />
+                    </div>
+
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">lock</span>
+                        <input
+                            class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
+                            placeholder="Password" type="password" />
+                    </div>
+
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">enhanced_encryption</span>
+                        <input
+                            class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
+                            placeholder="Confirm Password" type="password" />
+                    </div>
+
+                    <button
+                        class="v1-button flex w-full items-center justify-center overflow-hidden rounded-md h-12 px-4 text-white text-xl font-bold tracking-widest uppercase">
+                        <span>Register</span>
+                    </button>
+                </div>
+
+                <p class="text-[var(--text-secondary)] text-sm text-center mt-6 font-['Roboto',_sans-serif]">
+                    Already sworn to the Imperium?
+                    <a class="font-bold text-[var(--primary-color)] hover:text-[#ff5a1f] hover:underline" href="login.html">Login
+                        here.</a>
+                </p>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
