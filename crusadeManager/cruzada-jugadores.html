@@ -4,11 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="../crusadeManager/static/style/jugadores.css">
 
     <!--Bootstrap-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--Tailwindcss-->  
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 
     <title>Jugadores</title>
 </head>
@@ -16,34 +20,119 @@
 <body>
 
     <nav class="navbar bg-dark border-bottom border-body navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        
         <div class="container-fluid">
+
             <a class="navbar-brand" href="#">Navbar</a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" onclick="window.location.href='cruzada.html'" aria-current="page" href="#">Evento</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" onclick="window.location.href='cruzada-jugadores.html'" href="#">Jugadores</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" onclick="window.location.href='cruzada-emparejamiento.html'" href="#">Emparejamiento</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" onclick="window.location.href='cruzada-placings.html'">Placings</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" onclick="window.location.href='cruzada-usuario.html'">Detalles de jugador</a>
-                    </li>
-                </ul>
-            </div>
+
         </div>
     </nav>
 
+    <div>
+
+        <!--Elemento contenedor de contenedores, declara que es una cosa en general-->
+        <main class="flex-1 px-10 py-8">
+
+            <!--contenedor de Seccion y Tabla-->
+            <div class="max-w-7xl mx-auto">
+                <!--Seccion superior a tabla-->
+                <div class="flex items-center justify-between mb-8">
+                    <h1 class="text-4xl font-bold uppercase tracking-wider text-white"
+                        style="text-shadow: 2px 2px 4px #000">
+                        Player Roster
+                    </h1>
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 bg-[var(--primary-color)] hover:bg-orange-700 text-white font-bold rounded-sm shadow-lg transition-all duration-300 transform hover:scale-105">
+                        <span class="material-symbols-outlined"> add </span>
+                        Invitar jugador
+                    </button>
+                </div>
+
+                <!--Tabla jugadores-->
+                <div class="overflow-y-auto max-h-96 @container">
+                    <div
+                        class="rounded-sm border border-[var(--primary-color)]/40 bg-[#1a1a1a]/80 backdrop-blur-sm shadow-2xl shadow-black/50">
+                        <table class="min-w-full divide-y divide-[var(--primary-color)]/30">
+                            <!--Cabeza de tabla-->
+                            <thead class="bg-black/30">
+                                <tr>
+                                    <th class="table-120 text-center text-white">
+                                        ID
+                                    </th>
+                                    <th class="table-240 text-center text-white">
+                                        Name
+                                    </th>
+                                    <th class="table-360 text-center text-white">
+                                        Faction
+                                    </th>
+                                    <th class="table-480 text-center text-white">
+                                        Actions
+                                    </th>
+                                </tr>
+                            </thead>
+                            <!--Cuerpo Tabla (Ejemplo)-->
+                            <tbody class="divide-y">
+
+                                <tr class="hover:bg-[var(--primary-color)]/10 transition-colors">
+                                    <!--ID-->
+                                    <td class="table-120 text-center text-gray-400">
+                                        #001
+                                    </td>
+                                    <!--NAME-->
+
+                                    <td class="table-240 text-center text-white font-medium">
+                                        Marcus Cole
+                                    </td>
+                                    <!--FACTION-->
+                                    <td class="table-360 text-center">
+                                        <span class="faction-badge faction-space-marines">Space Marines</span>
+                                    </td>
+                                    <!--DETAILS-->
+                                    <td class="table-480 text-center">
+                                        <a class="text-[var(--primary-color)] hover:text-orange-400 font-bold"
+                                            href="#">View Details</a> <!--href = link a info player-->
+                                    </td>
+                                </tr>
+
+                                <tr class="hover:bg-[var(--primary-color)]/10 transition-colors">
+                                    <!--ID-->
+                                    <td class="table-120 text-center text-gray-400">
+                                        #002
+                                    </td>
+                                    <!--NAME-->
+
+                                    <td class="table-240 text-center text-white font-medium">
+                                        El Papu
+                                    </td>
+                                    <!--FACTION-->
+                                    <td class="table-360 text-center">
+                                        <span class="faction-badge faction-space-marines">Terrible geyyyy</span>
+                                    </td>
+                                    <!--DETAILS-->
+                                    <td class="table-480 text-center">
+                                        <a class="text-[var(--primary-color)] hover:text-orange-400 font-bold"
+                                            href="#">View Details</a> <!--href = link a info player-->
+                                    </td>
+                                </tr>
+                                
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+        </main>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     
 </body>
+
 </html>
