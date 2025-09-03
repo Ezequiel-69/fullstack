@@ -15,7 +15,6 @@ window.onload = function(){
             document.getElementById("tituloHome").textContent = "Bienvenido " + usuarioLogeado.nombre
         }
     }
-   
 }
 
 //Accendiendo al valor de nombre del diccionario 
