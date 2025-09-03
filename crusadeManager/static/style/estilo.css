@@ -19,7 +19,7 @@ body {
   margin: 0;
   height: 100vh;
   background: 
-    linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.5)), /*Para que la imagen se oscurezca*/
+    linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), /*Para que la imagen se oscurezca*/
     url('../img/fondo.jpg') no-repeat center center fixed;
   background-size: cover; /*La imagen se ajusta un poco*/
   color: rgb(250, 250, 250); /*Color de las letras directamente en el body*/
