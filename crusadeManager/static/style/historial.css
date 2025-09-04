@@ -1,0 +1,92 @@
+/*Ezequiel*/
+body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    font-family: 'Roboto Condensed', sans-serif;
+    background-image: url('https://www.transparenttextures.com/patterns/crissxcross.png');
+    background-attachment: fixed;
+}
+
+.navbar {
+    background-color: #000000;
+    border-bottom: 3px solid #ff4500;
+}
+
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #ff4500 !important;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.navbar-brand svg {
+    filter: drop-shadow(0px 0px 3px #ff4500);
+}
+
+.page-title {
+    font-family: 'Orbitron', sans-serif;
+    color: #f5f5f5;
+    text-shadow: 2px 2px 5px #000;
+    border-bottom: 2px solid #555;
+    padding-bottom: 10px;
+}
+
+.page-subtitle {
+    color: #a0a0a0;
+    font-style: italic;
+}
+
+.table-dark-metal {
+    background-color: #2c2c2c;
+    border: 2px solid #444;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    background-image: url('https://www.transparenttextures.com/patterns/worn-dots.png');
+}
+
+.table-dark-metal thead th {
+    background-color: #111111;
+    color: #ff4500;
+    border-bottom: 3px solid #ff4500;
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.table-dark-metal tbody tr {
+    border-bottom: 1px solid #444;
+}
+
+.table-dark-metal tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table-dark-metal tbody td {
+    color: #c7c7c7;
+    vertical-align: middle;
+}
+
+.table-dark-metal tbody tr:hover td {
+    background-color: #383838;
+    color: #ffffff;
+}
+
+.campaign-name {
+    font-weight: 700;
+    color: #e0e0e0;
+}
+
+.victor-name {
+    color: #ff4500;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000;
+}
+
+.container {
+    background-color: #222222;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    border: 1px solid #333;
+    margin-top: 2rem;
+    box-shadow: inset 0 0 10px #000;
+}
