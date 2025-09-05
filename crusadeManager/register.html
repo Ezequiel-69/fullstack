@@ -35,7 +35,7 @@
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">person</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Username" type="text" />
+                        placeholder="Username" type="text" id="usuario"/>
                 </div>
 
                 <div class="relative">
@@ -43,7 +43,7 @@
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">email</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Email" type="email" />
+                        placeholder="Email" type="email" id="correoElectronico"/>
                 </div>
 
                 <div class="relative">
@@ -51,7 +51,7 @@
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">lock</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Password" type="password" />
+                        placeholder="Password" type="password" id="password1"/>
                 </div>
 
                 <div class="relative">
@@ -59,10 +59,10 @@
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">enhanced_encryption</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Confirm Password" type="password" />
+                        placeholder="Confirm Password" type="password" id="password2"/>
                 </div>
 
-                <button
+                <button onclick="registroUsuario()"
                     class="v1-button flex w-full items-center justify-center overflow-hidden rounded-md h-12 px-4 text-white text-xl font-bold tracking-widest uppercase">
                     <span>Register</span>
                 </button>
@@ -77,6 +77,7 @@
         </div>
     </div>
     </div>
+    <script src="../crusadeManager/static/js/verificaciones.js"></script>
 </body>
 
 </html>
