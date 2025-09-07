@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <!--Ezequiel-->
+
 <head>
     <meta charset="utf-8" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
@@ -24,9 +25,9 @@
                 <img src="/crusadeManager/static/icons/skull.svg" alt="Icono calavera" />
 
                 <h1 class=" text-4xl text-center text-white font-bold leading-tight tracking-wider uppercase"
-                        style="text-shadow: 0 0 10px var(--border-color);">
-                        Imperium Archives
-                        </h1>
+                    style="text-shadow: 0 0 10px var(--border-color);">
+                    Imperium Archives
+                </h1>
             </div>
             <!--Ingreso de datos-->
             <div class="space-y-6">
@@ -37,20 +38,25 @@
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
                         placeholder="Username or Email" type="text" id="loginUser" />
                 </div>
+                <div id="error-loginUser" class="text-red-500 text-sm mt-1"></div>
+
                 <div class="relative">
                     <span
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">lock</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Password" type="password" id="loginPassword"/>
+                        placeholder="Password" type="password" id="loginPassword" />
                 </div>
-                
+                <div id="error-loginPassword" class="text-red-500 text-sm mt-1"></div>
+
                 <button
-                    class="v1-button flex w-full items-center justify-center overflow-hidden rounded-md h-12 px-4 text-white text-xl font-bold tracking-widest uppercase" 
+                    class="v1-button flex w-full items-center justify-center overflow-hidden rounded-md h-12 px-4 text-white text-xl font-bold tracking-widest uppercase"
                     onclick="loginUsuario()">
                     <span>For the Emperor!</span>
                 </button>
             </div>
+            <div id="alerta-login" class="text-center mt-4 font-bold"></div>
+
             <!--Crear cuenta-->
             <p class="text-[var(--text-secondary)] text-sm text-center mt-6 font-['Roboto',_sans-serif]">
                 New to the Crusade?
@@ -62,7 +68,8 @@
         </div>
     </div>
 
-    <script src="../crusadeManager/static/js/verificaciones.js"></script>
+    <script src="../crusadeManager/static/js/log.js"></script>
+
 </body>
 
 </html>
