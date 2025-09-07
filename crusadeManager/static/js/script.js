@@ -1,3 +1,4 @@
+
 console.log("se cargo correctamente mi script ")
 let usuariosAdmin = {
     "correo":"jeremias.silva.ale@gmail.com",
@@ -95,5 +96,4 @@ titulos.addEventListener('mouseenter',function(){
 titulos.addEventListener('mouseleave', function(){
     titulos.textContent = "Saliste del titulo "
 })
-
 

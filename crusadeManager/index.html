@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-
+<!--Jeremias-->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,7 +15,7 @@
     <nav class="navbar bg-dark border-bottom border-body navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
 
         <div class="container-fluid">
-            <a class="navbar-brand" href="#"></a>
+            <a class="navbar-brand" href="#">C.M</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -24,7 +24,8 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Crusade Manager</a>
+                        <a class="nav-link active" onclick="window.location.href='index.html'" aria-current="page"
+                            href="#">Crusade Manager</a>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
@@ -32,8 +33,10 @@
                             Cruzadas
                         </a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Mis cruzadas</a></li>
-                            <li><a class="dropdown-item" href="#">Crear Cruzarada</a></li>
+                            <li><a class="dropdown-item" href="#" onclick="window.location.href='cruzada.html'">Mis
+                                    cruzadas</a></li>
+                            <li><a class="dropdown-item" href="#" onclick="window.location.href='cruzada.html'">Crear
+                                    Cruzarada</a></li>
                             <li>
                                 <hr class="dropdown-divider">
                             </li>
@@ -43,15 +46,23 @@
                                     onclick="window.location.href='register.html'">registro de usuario</a></li>
                         </ul>
                     </li>
+                    <div class="d-flex align-items-center" id="user-section">
+                        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="usuario"
+                            class="rounded-circle" onclick="window.location.href='login.html'" width="32" height="32">
+                        <a href="#" class="nav-link text-white ms-2" onclick="window.location.href='login.html'">Iniciar
+                            Sesión</a>
+                    </div>
                 </ul>
             </div>
         </div>
     </nav>
 
 
+
     <div class="container">
         <div class="row justify-content-center">
-            <div class="col-12"> <!-- Deja margen de 1 columna a la izquierda y derecha -->
+
+            <div class="col-12"> <!-- No Deja margen de columnas a la izquierda y derecha -->
                 <div class="contenido">
 
 
@@ -136,17 +147,28 @@
                                 <span class="carousel-control-next-icon"></span>
                             </button>
                         </div>
+
+
+
+    <!-- Plantilla del cuadro oscurecido
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="contenido">
+
+                    <div class="centrar">
+                        <h1 class="text-format">titulo</h1>
+                    </div>
+                    <div class="centrar">
+                        <p class="text-format">texto</p>
                     </div>
 
                 </div>
-
-
-
-
-
             </div>
         </div>
     </div>
+    -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>

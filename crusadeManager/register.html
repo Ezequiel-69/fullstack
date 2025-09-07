@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-
+<!--Ezequiel-->
 <head>
     <meta charset="utf-8" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
@@ -10,7 +10,7 @@
     <title>Register Design</title>
     <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link rel="stylesheet" href="static/style/styles.css" />
+    <link rel="stylesheet" href="../crusadeManager/static/style/log-reg.css" />
 
 </head>
 
@@ -35,38 +35,44 @@
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">person</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Username" type="text" />
+                        placeholder="Username" type="text" id="usuario"/>
                 </div>
+                <div id="error-usuario" class="text-red-500 text-sm mt-1"></div>
 
                 <div class="relative">
                     <span
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">email</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Email" type="email" />
+                        placeholder="Email" type="email" id="correoElectronico"/>
                 </div>
+                <div id="error-correoElectronico" class="text-red-500 text-sm mt-1"></div>
 
                 <div class="relative">
                     <span
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">lock</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Password" type="password" />
+                        placeholder="Password" type="password" id="password1"/>
                 </div>
+                <div id="error-password1" class="text-red-500 text-sm mt-1"></div>
 
                 <div class="relative">
                     <span
                         class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]">enhanced_encryption</span>
                     <input
                         class="form-input input-field flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md h-12 pl-10 pr-3 text-lg"
-                        placeholder="Confirm Password" type="password" />
+                        placeholder="Confirm Password" type="password" id="password2"/>
                 </div>
+                <div id="error-password2" class="text-red-500 text-sm mt-1"></div>
 
-                <button
+                <button onclick="registroUsuario()"
                     class="v1-button flex w-full items-center justify-center overflow-hidden rounded-md h-12 px-4 text-white text-xl font-bold tracking-widest uppercase">
                     <span>Register</span>
                 </button>
+
             </div>
+            <div id="alerta-general" class="text-red-500 text-sm mt-2"></div>
 
             <p class="text-[var(--text-secondary)] text-sm text-center mt-6 font-['Roboto',_sans-serif]">
                 Already sworn to the Imperium?
@@ -77,6 +83,8 @@
         </div>
     </div>
     </div>
+    <script src="../crusadeManager/static/js/reg.js"></script>
+    
 </body>
 
 </html>
