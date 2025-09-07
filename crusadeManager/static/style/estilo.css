@@ -30,6 +30,7 @@ body {
   justify-content: center;
   display: flex;
   align-items: center;
+  
 }
 
 .text-format{
@@ -38,10 +39,10 @@ body {
 
 .contenido {
       background: rgba(0, 0, 0, 0.6); /* Oscuro y transparente */
-      color: white;
-      border-radius: 15px;
+      color: white; 
+      /* border-radius: 15px; Bordes round */
+      /* margin-top: 20px; Separación de la navbar*/
       padding: 20px;
-      margin-top: 20px;
       min-height: calc(100vh - 70px); /* Ajusta la altura según la navbar */
     }
 
