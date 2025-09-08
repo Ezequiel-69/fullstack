@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Jeremias-->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,8 +27,7 @@
                             href="#">Evento</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" onclick="window.location.href='jugadores.html'"
-                            href="#">Jugadores</a>
+                        <a class="nav-link" onclick="window.location.href='jugadores.html'" href="#">Jugadores</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" onclick="window.location.href='emparejamiento.html'"
@@ -37,226 +37,402 @@
                         <a class="nav-link" onclick="window.location.href='placings.html'" href="#">Placings</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" onclick="window.location.href='usuario.html'" href="#">Detalles de
+                        <a class="nav-link active" onclick="window.location.href='usuario.html'" href="#">Detalles de
                             jugador</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-
-    <!--Cuadro oscurecido-->
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-12">
                 <div class="contenido">
 
-                    <!--Datasheet de una unidad-->
-                    <div class="col-12">
-                        <div class="table-responsive">
-                            <table class="table table-bordered text-center">
+                    <h1 class="centrar">Roster</h1>
 
-                                <!-- Encabezado de stats -->
-                                <thead class="table-dark">
-                                    <tr>
-                                        <td class="text-start" colspan="10">
-                                            <strong>Rogal Dorn Battle Tank</strong> LV2
-                                        </td>
-                                    </tr>
-                                </thead>
-                                <thead class="table-light">
-                                    <tr>
-                                        <th colspan="1">M</th>
-                                        <th colspan="1">T</th>
-                                        <th colspan="1">SV</th>
-                                        <th colspan="2">Invu</th>
-                                        <th colspan="1">W</th>
-                                        <th colspan="2">LD</th>
-                                        <th colspan="1">OC</th>
-                                    </tr>
-                                </thead>
+                    <div class="container mt-5">
+                        <div class="row">
+                            <!-- Columna izquierda: Roster -->
+                            <div class="col-12 col-md-4 mb-4">
+                                <div class="bg-dark bg-opacity-75 rounded-lg shadow-2xl p-4 text-white">
+                                    <h4 class="mb-3 text-center">Roster de Alyra Dorne</h4>
+                                    <textarea class="form-control text-white bg-dark" rows="20" readonly
+                                        style="white-space: pre-wrap;">
+Blood and Thunder (2000 points)
 
-                                <!-- Valores de la unidad -->
-                                <tbody>
-                                    <tr>
+Astra Militarum
+Strike Force (2000 points)
+Combined Arms
 
-                                        <td colspan="1">10"</td>
-                                        <td colspan="1">12</td>
-                                        <td colspan="1">2+</td>
-                                        <td colspan="2">NONE</td>
-                                        <td colspan="1">18</td>
-                                        <td colspan="2">7+</td>
-                                        <td colspan="1">5</td>
-                                    </tr>
 
-                                    <!-- Fila de Armas, sus stats y habilidades de arma -->
-                                    <thead class="table-dark">
-                                        <tr>
-                                            <th colspan="2">Ranged Weapons</th>
-                                            <th colspan="1">Range</th>
-                                            <th colspan="1">A</th>
-                                            <th colspan="1">BS</th>
-                                            <th colspan="1">S</th>
-                                            <th colspan="1">AP</th>
-                                            <th colspan="1">D</th>
-                                            <th colspan="1">habilidades</th>
-                                        </tr>
-                                    </thead>
-                                <tbody>
-                                    <tr>
-                                        <td colspan="2">Castigator gatling cannon</td>
-                                        <td colspan="1">24"</td>
-                                        <td colspan="1">12</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">5</td>
-                                        <td colspan="1">0</td>
-                                        <td colspan="1">1</td>
-                                        <td colspan="1">NONE</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Coaxial Autocannon</td>
-                                        <td colspan="1">48"</td>
-                                        <td colspan="1">2</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">9</td>
-                                        <td colspan="1">-1</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">NONE</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Heavy Bolter</td>
-                                        <td colspan="1">36"</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">5</td>
-                                        <td colspan="1">-1</td>
-                                        <td colspan="1">2</td>
-                                        <td colspan="1">Sustained Hits 1</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Heavy Stubber</td>
-                                        <td colspan="1">36"</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">4</td>
-                                        <td colspan="1">0</td>
-                                        <td colspan="1">1</td>
-                                        <td colspan="1">RAPID FIRE 3</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">MeltaGun</td>
-                                        <td colspan="1">12"</td>
-                                        <td colspan="1">1</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">9</td>
-                                        <td colspan="1">-4</td>
-                                        <td colspan="1">D6</td>
-                                        <td colspan="1">Melta 2</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Multi-Melta</td>
-                                        <td colspan="1">18"</td>
-                                        <td colspan="1">2</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">9</td>
-                                        <td colspan="1">-4</td>
-                                        <td colspan="1">D6</td>
-                                        <td colspan="1">Melta 2</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Oppresor Cannon</td>
-                                        <td colspan="1">72"</td>
-                                        <td colspan="1">D6+3</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">12</td>
-                                        <td colspan="1">-2</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">Blast</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Pulveriser Cannon</td>
-                                        <td colspan="1">24"</td>
-                                        <td colspan="1">D6</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">9</td>
-                                        <td colspan="1">-3</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">Blast</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">Oppresor Cannon</td>
-                                        <td colspan="1">48"</td>
-                                        <td colspan="1">D6+3</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">10</td>
-                                        <td colspan="1">-1</td>
-                                        <td colspan="1">3</td>
-                                        <td colspan="1">Blast, Twin-Linked</td>
-                                    </tr>
-                                </tbody>
-                                <!-- Armas Melee-->
-                                <thead class="table-dark">
-                                    <tr>
-                                        <th colspan="2">Melee Weapons</th>
-                                        <th colspan="1">Range</th>
-                                        <th colspan="1">A</th>
-                                        <th colspan="1">BS</th>
-                                        <th colspan="1">S</th>
-                                        <th colspan="1">AP</th>
-                                        <th colspan="1">D</th>
-                                        <th colspan="1">habilidades</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td colspan="2">Armoured Tracks</td>
-                                        <td colspan="1">NONE</td>
-                                        <td colspan="1">6</td>
-                                        <td colspan="1">4+</td>
-                                        <td colspan="1">7</td>
-                                        <td colspan="1">0</td>
-                                        <td colspan="1">1</td>
-                                        <td colspan="1">NONE</td>
-                                    </tr>
+CHARACTERS
 
-                                </tbody>
-                                <!--Habilidades y mejoras de Cruzada-->
-                                <thead class="table-dark">
-                                    <tr>
-                                        <th colspan="3">Habilidades de unidad</th>
-                                        <th colspan="6">Mejoras de Cruzada</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td colspan="3"><strong>Ablative Plating:</strong>Once per battle,
-                                            when an attack is allocated to this model, you change the Damage
-                                            characteristic of that attack to 0.</td>
-                                        <td colspan="6"><strong>Ablative Plating:</strong>Once per battle,
-                                            when an attack is allocated to this model, you change the Damage
-                                            characteristic of that attack to 0.</td>
-                                    </tr>
-                                    <!-- Fila keywords / faccion-->
-                                    <tr>
-                                        <td colspan="2" class="text-start">
-                                            <strong>Faction:</strong> 'Astra Militarum'
+Cadian Command Squad (65 points)
+• 1x Cadian Commander
+• 1x Plasma pistol
+1x Power fist
+• 1x Cadian Veteran Guardsman
+• 1x Close combat weapon
+1x Plasma gun
+1x Plasma pistol
+• 1x Cadian Veteran Guardsman
+• 1x Close combat weapon
+1x Lasgun
+1x Master Vox
+• 1x Cadian Veteran Guardsman
+• 1x Close combat weapon
+1x Lasgun
+1x Medi-pack
+• 1x Cadian Veteran Guardsman
+• 1x Close combat weapon
+1x Lasgun
+1x Regimental Standard
 
-                                        </td>
-                                        <td colspan="7" class="text-start">
-                                            <strong>Keywords:</strong> 'Imperium', 'Vehicle', 'Squadron', 'Smoke'
+Commissar (30 points)
+• 1x Plasma pistol
+1x Power weapon
 
-                                        </td>
+Rogal Dorn Commander (265 points)
+• 1x Armoured tracks
+1x Coaxial autocannon
+1x Heavy stubber
+2x Meltagun
+2x Multi-melta
+1x Oppressor cannon
+1x Pulveriser cannon
 
-                                    </tr>
-                                </tbody>
-                            </table>
+Rogal Dorn Commander (265 points)
+• 1x Armoured tracks
+1x Coaxial autocannon
+1x Heavy stubber
+2x Meltagun
+2x Multi-melta
+1x Oppressor cannon
+1x Pulveriser cannon
+
+Ursula Creed (85 points)
+• Warlord
+• 1x Duty and Vengeance
+1x Power weapon
+
+
+BATTLELINE
+
+Cadian Shock Troops (65 points)
+• 1x Shock Trooper Sergeant
+• 1x Close combat weapon
+1x Sergeant’s autogun
+• 9x Shock Trooper
+• 9x Close combat weapon
+7x Lasgun
+1x Meltagun
+1x Plasma gun
+1x Vox-caster
+
+Death Korps of Krieg (65 points)
+• 1x Death Korps Watchmaster
+• 1x Plasma pistol
+1x Power weapon
+• 9x Death Korps Trooper
+• 9x Close combat weapon
+1x Death Korps Medi-pack
+7x Lasgun
+1x Meltagun
+1x Plasma gun
+1x Vox-caster
+
+Death Korps of Krieg (65 points)
+• 1x Death Korps Watchmaster
+• 1x Plasma pistol
+1x Power weapon
+• 9x Death Korps Trooper
+• 9x Close combat weapon
+1x Death Korps Medi-pack
+7x Lasgun
+1x Meltagun
+1x Plasma gun
+1x Vox-caster
+
+
+DEDICATED TRANSPORTS
+
+Chimera (85 points)
+• 1x Armoured tracks
+2x Heavy flamer
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lasgun array
+
+Chimera (85 points)
+• 1x Armoured tracks
+2x Heavy flamer
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lasgun array
+
+
+OTHER DATASHEETS
+
+Krieg Heavy Weapons Squad (75 points)
+• 3x Heavy Weapons Gunner
+• 3x Close combat weapon
+3x Krieg heavy flamer
+3x Laspistol
+• 1x Fire Coordinator
+• 1x Close combat weapon
+1x Laspistol
+
+Leman Russ Battle Tank (185 points)
+• 1x Armoured tracks
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lascannon
+1x Leman Russ battle cannon
+2x Multi-melta
+
+Leman Russ Exterminator (180 points)
+• 1x Armoured tracks
+1x Exterminator autocannon
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lascannon
+2x Multi-melta
+
+Leman Russ Vanquisher (145 points)
+• 1x Armoured tracks
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lascannon
+2x Plasma cannon
+1x Vanquisher battle cannon
+
+Leman Russ Vanquisher (145 points)
+• 1x Armoured tracks
+1x Heavy stubber
+1x Hunter-killer missile
+1x Lascannon
+2x Plasma cannon
+1x Vanquisher battle cannon
+
+Scout Sentinels (55 points)
+• 1x Close combat weapon
+1x Hunter-killer missile
+1x Lascannon
+1x Sentinel chainsaw
+
+Tempestus Scions (140 points)
+• 1x Tempestor
+• 1x Plasma pistol
+1x Power fist
+• 9x Tempestus Scion
+• 9x Close combat weapon
+5x Hot-shot lasgun
+2x Meltagun
+2x Plasma gun
+
+Exported with App Version: v1.40.1 (94), Data Version: v675
+        </textarea>
+                                </div>
+                            </div>
+
+                            <!-- Columna derecha: Stats de la unidad -->
+                            <div class="col-12 col-md-8 mb-4">
+                                <div class="bg-dark bg-opacity-75 rounded-lg shadow-2xl p-4 text-white">
+                                    <h4 class="mb-3 text-center">Rogal Dorn Battle Tank - LV2</h4>
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered text-center text-white align-middle">
+                                            <!-- Stats principales -->
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <td colspan="1">M</td>
+                                                    <td colspan="1">T</td>
+                                                    <td colspan="1">SV</td>
+                                                    <td colspan="2">Invu</td>
+                                                    <td colspan="1">W</td>
+                                                    <td colspan="2">LD</td>
+                                                    <td colspan="1">OC</td>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>10"</td>
+                                                    <td>12</td>
+                                                    <td>2+</td>
+                                                    <td colspan="2">NONE</td>
+                                                    <td>18</td>
+                                                    <td colspan="2">7+</td>
+                                                    <td>5</td>
+                                                </tr>
+                                            </tbody>
+
+                                            <!-- Ranged Weapons -->
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th colspan="2">Ranged Weapons</th>
+                                                    <th>Range</th>
+                                                    <th>A</th>
+                                                    <th>BS</th>
+                                                    <th>S</th>
+                                                    <th>AP</th>
+                                                    <th>D</th>
+                                                    <th>Habilidades</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td colspan="2">Castigator Gatling Cannon</td>
+                                                    <td>24"</td>
+                                                    <td>12</td>
+                                                    <td>4+</td>
+                                                    <td>5</td>
+                                                    <td>0</td>
+                                                    <td>1</td>
+                                                    <td>NONE</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Coaxial Autocannon</td>
+                                                    <td>48"</td>
+                                                    <td>2</td>
+                                                    <td>4+</td>
+                                                    <td>9</td>
+                                                    <td>-1</td>
+                                                    <td>3</td>
+                                                    <td>NONE</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Heavy Bolter</td>
+                                                    <td>36"</td>
+                                                    <td>3</td>
+                                                    <td>4+</td>
+                                                    <td>5</td>
+                                                    <td>-1</td>
+                                                    <td>2</td>
+                                                    <td>Sustained Hits 1</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Heavy Stubber</td>
+                                                    <td>36"</td>
+                                                    <td>3</td>
+                                                    <td>4+</td>
+                                                    <td>4</td>
+                                                    <td>0</td>
+                                                    <td>1</td>
+                                                    <td>RAPID FIRE 3</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">MeltaGun</td>
+                                                    <td>12"</td>
+                                                    <td>1</td>
+                                                    <td>4+</td>
+                                                    <td>9</td>
+                                                    <td>-4</td>
+                                                    <td>D6</td>
+                                                    <td>Melta 2</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Multi-Melta</td>
+                                                    <td>18"</td>
+                                                    <td>2</td>
+                                                    <td>4+</td>
+                                                    <td>9</td>
+                                                    <td>-4</td>
+                                                    <td>D6</td>
+                                                    <td>Melta 2</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Oppressor Cannon</td>
+                                                    <td>72"</td>
+                                                    <td>D6+3</td>
+                                                    <td>4+</td>
+                                                    <td>12</td>
+                                                    <td>-2</td>
+                                                    <td>3</td>
+                                                    <td>Blast</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Pulveriser Cannon</td>
+                                                    <td>24"</td>
+                                                    <td>D6</td>
+                                                    <td>4+</td>
+                                                    <td>9</td>
+                                                    <td>-3</td>
+                                                    <td>3</td>
+                                                    <td>Blast</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2">Oppressor Cannon</td>
+                                                    <td>48"</td>
+                                                    <td>D6+3</td>
+                                                    <td>4+</td>
+                                                    <td>10</td>
+                                                    <td>-1</td>
+                                                    <td>3</td>
+                                                    <td>Blast, Twin-Linked</td>
+                                                </tr>
+                                            </tbody>
+
+                                            <!-- Melee Weapons -->
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th colspan="2">Melee Weapons</th>
+                                                    <th>Range</th>
+                                                    <th>A</th>
+                                                    <th>BS</th>
+                                                    <th>S</th>
+                                                    <th>AP</th>
+                                                    <th>D</th>
+                                                    <th>Habilidades</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td colspan="2">Armoured Tracks</td>
+                                                    <td>NONE</td>
+                                                    <td>6</td>
+                                                    <td>4+</td>
+                                                    <td>7</td>
+                                                    <td>0</td>
+                                                    <td>1</td>
+                                                    <td>NONE</td>
+                                                </tr>
+                                            </tbody>
+
+                                            <!-- Habilidades de unidad y mejoras -->
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th colspan="3">Habilidades de unidad</th>
+                                                    <th colspan="6">Mejoras de Cruzada</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td colspan="3"><strong>Ablative Plating:</strong> Once per battle,
+                                                        when an attack is allocated to this model, you change the Damage
+                                                        characteristic of that attack to 0.</td>
+                                                    <td colspan="6"><strong>BT: WELL-DRILLED CREW</strong> Ranged
+                                                        weapons equipped by models in this unit have the [assault]
+                                                        ability.</td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2" class="text-start"><strong>Faction:</strong> Astra
+                                                        Militarum</td>
+                                                    <td colspan="7" class="text-start"><strong>Keywords:</strong>
+                                                        Imperium, Vehicle, Squadron, Smoke</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    
                 </div>
             </div>
         </div>
     </div>
+
+
 </body>
 
 </html>
